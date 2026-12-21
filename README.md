@@ -45,10 +45,10 @@ browser ──> proxy :9000 ──> immich :2283
 
 
 # if you need to deploy it do it yourself idm 
-bring your own b2 config put remote name in RCLONE_REMOTE
-folder name is same as your bucket name in most cases(do check by uploading a couple files)
-your url should be like https://NAME.s3.ZONE.backblazeb2.com/share/HASH/NAME.jpg 
-S3_PUBLIC_BASE is just https://NAME.s3.ZONE.backblazeb2.com ( create a url via rclone and paste it)
+- bring your own b2 config put remote name in RCLONE_REMOTE
+- folder name is same as your bucket name in most cases(do check by uploading a couple files)
+- your url should be like https://NAME.s3.ZONE.backblazeb2.com/share/HASH/NAME.jpg 
+- S3_PUBLIC_BASE is just https://NAME.s3.ZONE.backblazeb2.com ( create a url via rclone and paste it)
 
 
 # FUTURE TODOs
