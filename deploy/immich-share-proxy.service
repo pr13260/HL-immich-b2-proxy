@@ -1,0 +1,20 @@
+[Unit]
+Description=Immich rclone share proxy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Adjust user/group and paths to your installation.
+User=immich
+Group=immich
+WorkingDirectory=/opt/immich-share-proxy
+EnvironmentFile=/etc/immich-share-proxy.env
+ExecStart=/opt/immich-share-proxy/.venv/bin/python -m share_proxy.main
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
